@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skyline Industries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Skyline</h1>
+      <span class="full-name">Skyline Industries</span>
+    </div>
+    <nav>
+      <a href="#about">Over ons</a>
+      <a href="#services">Opties</a>
+      <a href="#booking">Boeken</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Welkom bij Skyline Industries</h2>
+    <p>Premium vluchten, wereldwijd.</p>
+    <a href="#booking" class="btn">Boek Nu</a>
+  </section>
+
+  <section id="about">
+    <h2>Over ons</h2>
+    <p>Skyline Industries biedt veilige, luxe vluchten wereldwijd.</p>
+  </section>
+
+  <section id="services">
+    <h2>Onze Vluchtopties</h2>
+    <div class="cards">
+      <!-- voorbeelden -->
+      <div class="card"><h3>Stad → Stad</h3><p>Beschrijving</p></div>
+      <div class="card"><h3>Stad → Stad</h3><p>Beschrijving</p></div>
+      <div class="card"><h3>Stad → Stad</h3><p>Beschrijving</p></div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Boeking</h2>
+    <form id="bookingForm">
+      <label>Bestemming:</label>
+      <input type="text" id="destination" list="cities-list" placeholder="Typ voor suggestie" autocomplete="off" required />
+      <datalist id="cities-list">
+        <!-- voorbeeld steden -->
+        <option value="Paris, France">
+        <option value="New York, USA">
+        <option value="Tokyo, Japan">
+        <option value="Dubai, UAE">
+        <option value="London, UK">
+        <!-- … voeg meer toe, idealiter 100+ steden -->
+      </datalist>
+
+      <label>Datum:</label>
+      <input type="date" id="travelDate" min="2025-12-06" max="2025-12-20" required />
+
+      <label>Naam:</label>
+      <input type="text" id="name" required />
+      <label>E‑mail:</label>
+      <input type="email" id="email" required />
+
+      <button type="submit" class="btn">Reserveer & Betaal</button>
+    </form>
+
+    <div id="paypal-button-container"></div>
+    <div id="message"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: info@skylineindustries.com</p>
+    <p>Tel: +31 6 12345678</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Skyline Industries</p>
+  </footer>
+
+  <script src="https://www.paypal.com/sdk/js?client-id=YOUR_SANDBOX_CLIENT_ID&currency=EUR"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
